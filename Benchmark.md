@@ -1,6 +1,6 @@
 **This benchmark shows the run times of each workflow module depending on the number of transcriptomes. These tests were performed on the [ABIMs](http://abims.sb-roscoff.fr/) cluster using 12 CPUS and 200GB of RAM. The transcriptomes used in the process are part of the [METdb](http://metdb.sb-roscoff.fr/metdb/) dataset**
 
-![](https://user-images.githubusercontent.com/59283578/153197964-f25abfe1-8edb-41aa-a4ed-35e908226be4.PNG)
+![](https://user-images.githubusercontent.com/59283578/153202706-33bbdc54-f84b-49aa-9b7a-032255f83563.PNG)
 
 ***
 
