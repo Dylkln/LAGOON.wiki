@@ -1,6 +1,6 @@
 * [Home](https://github.com/Dylkln/EGmnhn/wiki)
 * [Installation](https://github.com/Dylkln/EGmnhn/wiki/1.-Installation)
-* [Tutorial](https://github.com/Dylkln/EGmnhn/wiki/4.-Tutorial)
-* [Data Example](https://github.com/Dylkln/EGmnhn/wiki/4.-Data-Example)
+* [Tutorial](https://github.com/Dylkln/EGmnhn/wiki/2.-Tutorial)
+* [Data Example](https://github.com/Dylkln/EGmnhn/wiki/3.-Data-Example)
 * [Result Example](https://github.com/Dylkln/EGmnhn/wiki/4.-Result-Example)
 * [Benchmark](https://github.com/Dylkln/EGmnhn/wiki/Benchmark)
