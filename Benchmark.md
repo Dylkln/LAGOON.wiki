@@ -1,1 +1,1 @@
-![Runtimes of different modules of the workflow](/home/dylkln/Desktop/EGmnhn/logs_bench/index.png)
+file:///home/dylkln/Desktop/EGmnhn/logs_bench/index.png
