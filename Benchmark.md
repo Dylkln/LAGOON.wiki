@@ -2,7 +2,7 @@
 
 On the left we have the benchmark, on the right we have the DAG of jobs
 
-<img src="https://user-images.githubusercontent.com/59283578/153202706-33bbdc54-f84b-49aa-9b7a-032255f83563.PNG" width="450" height="400"/> <img src ="https://github.com/Dylkln/EGmnhn/blob/master/test/dag.svg" width="400" height="400"/>
+<img src="https://user-images.githubusercontent.com/59283578/153202706-33bbdc54-f84b-49aa-9b7a-032255f83563.PNG" width="550" height="400"/> <img src ="https://github.com/Dylkln/EGmnhn/blob/master/test/dag.svg" width="400" height="400"/>
 
 ***
 
