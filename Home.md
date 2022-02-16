@@ -4,10 +4,15 @@ I designed this workflow to treat large set of protein sequences with their asso
 
 It will perform several jobs including :
 
-* CAT : Concatenate your fasta files provides in input
-* DIAMOND_DB : Create a diamond database using [diamond](https://github.com/bbuchfink/diamond)
-* DIAMOND_BLASTP : Perform a blastp on the sequences using [diamond](https://github.com/bbuchfink/diamond)
-* DISTRIBUTION : Create several distribution graphs based on the number of alignment per overlap percentage, identity percentage and e_value. These graphs can be used to adjust your filtration parameters based on your data and the alignments retrieved from blastp
+* CAT : Concatenates your fasta files provides in input.
+* DIAMOND_DB : Creates a diamond database using [diamond](https://github.com/bbuchfink/diamond).
+* DIAMOND_BLASTP : Performs a blastp on the sequences using [diamond](https://github.com/bbuchfink/diamond).
+* DISTRIBUTION : Creates several distribution graphs based on the number of alignment per overlap percentage, identity percentage and e_value. These graphs can be used to adjust your filtration parameters based on your data and the alignments retrieved from blastp.
+* FILTER : Filters the diamond output based on chosen overlap, identity and e_value parameters.
+* DIAMOND2GRAPH : Converts the diamond output into an Igraph-python input
+* ATTRIBUTES : Associates every attributes to the sequence ID.
+* VERTICES : Associates every attributes to the vertice file.
+* NETWORK : Creates the sequence similarity network and extracts results (abondance matrix, percentage of each wanted attribute by connected component).
 
 This method demands two inputs :
 
@@ -19,3 +24,10 @@ I invite you to go on the [data example page](https://github.com/Dylkln/EGmnhn/w
 The analysis of your data will output several files including :
 
 * Several graphs of distribution
+* Diamond blastp alignment
+* Diamond blastp alignment filtered by overlap / identity / e_value
+* Sequence similarity network in graphml format
+* Abondance Matrix of the attributes you chose
+* Percentage of each attributes you chose by connected component
+
+I invite you to go on the [result example page](https://github.com/Dylkln/EGmnhn/wiki/4.-Result-Example) of this wiki to learn more about the results
