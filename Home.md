@@ -12,7 +12,7 @@ It will perform several jobs including :
 * DIAMOND2GRAPH : Converts the diamond output into an Igraph-python input
 * ATTRIBUTES : Associates every attributes to the sequence ID.
 * VERTICES : Associates every attributes to the vertice file.
-* NETWORK : Creates the sequence similarity network and extracts results (abondance matrix, percentage of each wanted attribute by connected component).
+* NETWORK : Creates the sequence similarity network and extracts results (abondance matrix, homogeneity score, percentage of each wanted attribute by connected component).
 
 This method demands two inputs :
 
