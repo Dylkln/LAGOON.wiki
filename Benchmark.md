@@ -1,14 +1,12 @@
 **This benchmark shows the run times of each workflow module depending on the number of transcriptomes. These tests were performed on the [ABIMs](http://abims.sb-roscoff.fr/) cluster using 12 CPUS and 200GB of RAM. The transcriptomes used in the process are part of the [METdb](http://metdb.sb-roscoff.fr/metdb/) dataset**
 
-To understand well the benchmark here is the DAG of jobs of the workflow.
+To understand well the benchmark, here is the directed acyclic graph of jobs of the workflow.
 
-<img src ="https://github.com/Dylkln/EGmnhn/blob/master/test/dag.svg"/>
+![dagjobs](https://user-images.githubusercontent.com/59283578/155995135-e3e6e707-8b0c-43eb-b74e-f7bde10a9160.PNG)
 
 #### Benchmark
 
-<img src="https://user-images.githubusercontent.com/59283578/153202706-33bbdc54-f84b-49aa-9b7a-032255f83563.PNG"/> 
-
-
+![benchmark](https://user-images.githubusercontent.com/59283578/155995165-a0eb7bff-42fe-4b3a-b67c-95765c9eca8d.PNG)
 
 ***
 
