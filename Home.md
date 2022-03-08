@@ -28,6 +28,7 @@ The analysis of your data will output several files including :
 * Diamond blastp alignment filtered by overlap / identity / e_value
 * Sequence similarity network in graphml format
 * Abondance Matrix of the attributes you chose
+* Homogeneity score of the attributes you chose
 * Percentage of each attributes you chose by connected component
 
 I invite you to go on the [result example page](https://github.com/Dylkln/EGmnhn/wiki/4.-Result-Example) of this wiki to learn more about the results
