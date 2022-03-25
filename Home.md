@@ -1,6 +1,6 @@
 # Welcome to the Wiki
 
-I designed NETAPS to treat a large set of protein sequences with their associated annotations using a sequence similarity network.
+I designed LAGOON to treat a large set of protein sequences with their associated annotations using a sequence similarity network.
 
 A sequence similarity network (SSN) allows to visualize relationships among protein sequences. In SSNs, the most related proteins are grouped together in clusters. The generation of a SSN involves two steps. First, a set of sequences to analyze is chosen, and an all-by-all blastp is performed to determine, for each pair of sequences in the dataset, their similarity as a consideration of their relatedness. The second step involves filtering the sequences into clusters, based on a similarity threshold that is user defined.
 
